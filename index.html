@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Baccha ❤️</title>
+    <style>
+        :root { --heart: #ff4d6d; --bg: #fff0f3; }
+        body { margin: 0; font-family: 'Arial', sans-serif; background: var(--bg); color: #333; overflow: hidden; }
+        .page { height: 100vh; width: 100vw; display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; box-sizing: border-box; }
+        .active { display: flex; animation: fadeIn 0.5s; }
+        .cartoon { width: 200px; height: 200px; margin-bottom: 20px; border-radius: 20px; }
+        .story-card { background: white; padding: 25px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); max-width: 400px; }
+        .next-btn { margin-top: 25px; background: var(--heart); color: white; border: none; padding: 12px 40px; border-radius: 50px; cursor: pointer; font-size: 1.1rem; font-weight: bold; }
+        .photo-frame { width: 250px; border: 10px solid white; border-radius: 10px; transform: rotate(-3deg); margin: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        #no-btn { position: absolute; background: #888; color: white; border: none; padding: 12px 40px; border-radius: 50px; cursor: pointer; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        h1 { color: var(--heart); font-size: 1.8rem; }
+    </style>
+</head>
+<body>
+
+    <div class="page active" id="p1">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm5pM2JxaDBpZmtqZHBueXNidXNueXNidXNueXNidXNueXNidXNueSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/vR6S6QjM2C7C1MREp1/giphy.gif" class="cartoon">
+        <div class="story-card">
+            <h1>Our School Days</h1>
+            <p>First time we met in school, we didn't even know each other. I was <b>really very shy</b> to say that I fell in love with you at first sight. I'm sorry for not expressing it then, I truly regret it.</p>
+        </div>
+        <button class="next-btn" onclick="go(2)">Next Chapter ❤️</button>
+    </div>
+
+    <div class="page" id="p2">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpueXNidXNueXNidXNueXNidXNueXNidXNueXNidXNueXNidXNueSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/MDJ9IbZYvYpko/giphy.gif" class="cartoon">
+        <div class="story-card">
+            <h1>The Wait</h1>
+            <p>Later on, I was getting news about you from school through my brother. Knowing you were fine made me okay, but I missed you a lot all those years.</p>
+        </div>
+        <button class="next-btn" onclick="go(3)">Next Chapter ❤️</button>
+    </div>
+
+    <div class="page" id="p3">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcm5neHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/LpDmM2WXO6GfSeQTbG/giphy.gif" class="cartoon">
+        <div class="story-card">
+            <h1>Finally Mine</h1>
+            <p>We met, I proposed, and you said yes! Our talks in college and at your home were amazing. Your mom is so kind, and I thank you for every effort you made to make me happy.</p>
+        </div>
+        <button class="next-btn" onclick="go(4)">Next Chapter ❤️</button>
+    </div>
+
+    <div class="page" id="p4">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm5pM2JxaDBpZmtqZHBueXNidXNueXNidXNueXNidXNueXNidXNueSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/vR6S6QjM2C7C1MREp1/giphy.gif" class="cartoon">
+        <div class="story-card">
+            <h1>7 Months Together</h1>
+            <p>It's been 7 months that we are a couple. Let our love continue for a lifetime. I love you so much, my Baccha.</p>
+        </div>
+        <button class="next-btn" onclick="go(5)">Click for a Secret ❤️</button>
+    </div>
+
+    <div class="page" id="p5">
+        <h1>I love you my sweet heart!</h1>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center;">
+            <img src="INSERT_PHOTO_LINK_HERE_1" class="photo-frame">
+            <img src="INSERT_PHOTO_LINK_HERE_2" class="photo-frame" style="transform: rotate(3deg);">
+        </div>
+        <p style="font-weight: bold; font-size: 1.4rem;">Will you marry me and be smiling always, Babby Boo? 💍</p>
+        
+        <div style="margin-top: 20px; width: 300px; height: 100px;">
+            <button class="next-btn" onclick="marry()">YES!</button>
+            <button id="no-btn" onmouseover="moveNo()">No</button>
+        </div>
+    </div>
+
+    <div class="page" id="p6">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3RscW5ueHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eHlzYnV4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/26FLdmIp6wJr91JAI/giphy.gif" class="cartoon">
+        <h1 style="font-size: 3rem;">We are successfully married now! 👰‍♀️🤵‍♂️</h1>
+        <p>I will love you forever.</p>
+    </div>
+
+    <script>
+        function go(n) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('p'+n).classList.add('active');
+        }
+
+        function moveNo() {
+            const btn = document.getElementById('no-btn');
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+
+        function marry() {
+            go(6);
+        }
+    </script>
+</body>
+</html>
